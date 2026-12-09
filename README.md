@@ -25,3 +25,5 @@
 - [唐李問對](https://zh.wikisource.org/w/index.php?oldid=2358304)
 - [荀子](https://zh.wikisource.org/w/index.php?oldid=1641418)
 - [荘子注 (四庫全書本)](https://zh.wikisource.org/w/index.php?oldid=633668)
+- [三國志](https://zh.wikisource.org/wiki/三國志)
+- [練兵實紀](https://zh.wikisource.org/w/index.php?oldid=2266541) · 正集後三卷及雜集另據 [守山閣叢書本](https://ctext.org/wiki.pl?if=gb&res=361082)
