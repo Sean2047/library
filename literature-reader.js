@@ -72,7 +72,7 @@ function sources(chapter) {
   const node = $('source-info');
   node.replaceChildren();
   const description = document.createElement('p');
-  description.textContent = book.version + ' · ' + book.license + ' 本站保留底本文字，按章節提供直排與橫排閱讀。';
+  description.textContent = book.version + ' · ' + book.license + ' 本站保留底本文字，按章節提供閱讀。';
   node.append(description);
   if (book.publicationNote) {
     const note = document.createElement('p');
@@ -81,7 +81,7 @@ function sources(chapter) {
   }
   const reference = document.createElement('p');
   const links = [
-    [book.sourceUrl, '維基文庫底本'],
+    [book.sourceRevisionUrl || book.sourceUrl, '維基文庫底本'],
     [chapter.revision ? 'https://zh.wikisource.org/w/index.php?oldid=' + encodeURIComponent(chapter.revision) : chapter.sourceUrl, '本章來源與署名'],
     ['https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0'],
   ];
@@ -101,7 +101,7 @@ async function init() {
   if (!id || !/^[a-z0-9-]+$/.test(id)) throw Error('找不到這部書，請返回書架選擇。');
   const response = await fetch('literature-' + id + '.json');
   if (!response.ok) throw Error('找不到這部書，請返回書架選擇。');
-  book=await response.json();if(book.id!==id||!Array.isArray(book.chapters)||!book.chapters.length)throw Error('書籍資料無效。');const old=stored(id);settings={chapter:0,layout:book.defaultWritingMode||'vertical',positions:{vertical:0,horizontal:0},size:22,dark:false,...old};settings.layout=['vertical','horizontal'].includes(settings.layout)?settings.layout:'vertical';settings.positions=settings.positions||{vertical:0,horizontal:0};settings.size=Math.min(48,Math.max(14,Number(settings.size)||22));const explicit=params.has('chapter'),requested=explicit?Number(params.get('chapter')):Number(settings.chapter);chapter=Number.isInteger(requested)&&requested>=0&&requested<book.chapters.length?requested:0;const resume=params.has('reset')||explicit&&requested!==Number(settings.chapter)?0:Number(settings.positions[settings.layout]||settings.y)||0;$('book-title').textContent=book.title;$('edition').textContent=book.author+' 著 · '+book.roundLabel+' · 繁體原文';for(const link of document.querySelectorAll('a[data-author-link]')){link.href=book.returnUrl;link.textContent='← 返回書架';}$('variant-toggle').hidden=!book.hasVariants;if(book.hasVariants)applyVariantVisibility();appearance();openChapter(chapter,resume);}
+  book=await response.json();if(book.id!==id||!Array.isArray(book.chapters)||!book.chapters.length)throw Error('書籍資料無效。');const english=book.language==='en';$('text').lang=english?'en':'zh-Hant';$('layout').hidden=english;const old=stored(id);settings={chapter:0,layout:book.defaultWritingMode||'vertical',positions:{vertical:0,horizontal:0},size:22,dark:false,...old};settings.layout=english?'horizontal':['vertical','horizontal'].includes(settings.layout)?settings.layout:'vertical';settings.positions=settings.positions||{vertical:0,horizontal:0};settings.size=Math.min(48,Math.max(14,Number(settings.size)||22));const explicit=params.has('chapter'),requested=explicit?Number(params.get('chapter')):Number(settings.chapter);chapter=Number.isInteger(requested)&&requested>=0&&requested<book.chapters.length?requested:0;const resume=params.has('reset')||explicit&&requested!==Number(settings.chapter)?0:Number(settings.positions[settings.layout]||settings.y)||0;$('book-title').textContent=book.title;$('edition').textContent=book.author+' 著 · '+book.roundLabel+(english?' · 英文原文':' · 繁體原文');for(const link of document.querySelectorAll('a[data-author-link]')){link.href=book.returnUrl;link.textContent='← 返回書架';}$('variant-toggle').hidden=!book.hasVariants;if(book.hasVariants)applyVariantVisibility();appearance();openChapter(chapter,resume);}
 $('variant-toggle').onclick=()=>{
   if(!book?.hasVariants)return;
   settings.showVariants=settings.showVariants===false;

@@ -1,6 +1,6 @@
 # 藏書閣
 
-收錄經史子集的直排雙行夾注、中國古典文學原文及武俠書目。從倉庫根目錄部署靜態網站。
+收錄經史子集的直排雙行夾注、中國古典文學原文、英美文學原文及武俠書目。從倉庫根目錄部署靜態網站。
 
 ## 底本與授權
 
@@ -55,3 +55,44 @@
 - [再生緣](https://zh.wikisource.org/zh-hant/%E5%86%8D%E7%94%9F%E7%B7%A3) · 侯芝改編八十回本（含梁德繩續補）
 - [雷峰塔奇傳](https://zh.wikisource.org/zh-hant/%E9%9B%B7%E5%B3%B0%E5%A1%94%E5%A5%87%E5%82%B3) · 維基文庫十三回本
 - [警世通言](https://zh.wikisource.org/zh-hant/%E8%AD%A6%E4%B8%96%E9%80%9A%E8%A8%80) · 維基文庫四十卷本
+
+## 英國與美國文學
+
+原著英文正文在美國屬公有領域。各閱讀頁提供底本、章節來源與適用條款。
+
+- [King Lear](https://en.wikisource.org/wiki/King_Lear_(1917)_Yale) · King Lear (1917) Yale
+- [Hamlet](https://en.wikisource.org/wiki/Hamlet_(1917)_Yale) · Hamlet (1917) Yale
+- [Macbeth](https://en.wikisource.org/wiki/Macbeth_(1918)_Yale) · Macbeth (1918) Yale
+- [Othello](https://en.wikisource.org/wiki/Shakespeare_-_First_Folio_facsimile_(1910)/The_Tragedie_of_Othello%2C_the_Moore_of_Venice) · Shakespeare - First Folio facsimile (1910)/The Tragedie of Othello, the Moore of Venice
+- [Antony and Cleopatra](https://en.wikisource.org/wiki/Antony_and_Cleopatra_(1921)_Yale) · Antony and Cleopatra (1921) Yale
+- [As You Like It](https://en.wikisource.org/wiki/As_You_Like_It_(1919)_Yale) · As You Like It (1919) Yale
+- [Twelfth Night](https://en.wikisource.org/wiki/Twelfth_Night_(1922)_Yale) · Twelfth Night (1922) Yale
+- [The Merchant of Venice](https://en.wikisource.org/wiki/Merchant_of_Venice_(1923)_Yale) · Merchant of Venice (1923) Yale
+- [A Midsummer Night's Dream](https://en.wikisource.org/wiki/Midsummer_Night%27s_Dream_(1918)_Yale) · Midsummer Night's Dream (1918) Yale
+- [Moll Flanders](https://en.wikisource.org/wiki/Moll_Flanders_and_Roxana/Moll_Flanders) · Moll Flanders and Roxana/Moll Flanders
+- [Pride and Prejudice](https://en.wikisource.org/wiki/Pride_and_Prejudice_(1813)) · Pride and Prejudice (1813)
+- [Emma](https://en.wikisource.org/wiki/Emma_(Austen)) · Emma (Austen)
+- [Persuasion](https://en.wikisource.org/wiki/Persuasion) · Persuasion
+- [Jane Eyre](https://en.wikisource.org/wiki/Jane_Eyre_(1st_edition)) · Jane Eyre (1st edition)
+- [Villette](https://en.wikisource.org/wiki/Villette_(1st_edition)) · Villette (1st edition)
+- [Wuthering Heights](https://en.wikisource.org/wiki/Wuthering_Heights_(1st_edition)) · Wuthering Heights (1st edition)
+- [The Tenant of Wildfell Hall](https://en.wikisource.org/wiki/The_Tenant_of_Wildfell_Hall_(emended_1st_edition)) · The Tenant of Wildfell Hall (emended 1st edition)
+- [Middlemarch](https://en.wikisource.org/wiki/Middlemarch_(1871)) · Middlemarch (1871)
+- [North and South](https://en.wikisource.org/wiki/North_and_South_(First_Edition)) · North and South (First Edition)
+- [Vanity Fair](https://en.wikisource.org/wiki/Vanity_Fair_(Thackeray)) · Vanity Fair (Thackeray)
+- [Daniel Deronda](https://en.wikisource.org/wiki/Daniel_Deronda_(First_Edition)) · Daniel Deronda (First Edition)
+- [Tess of the d'Urbervilles](https://en.wikisource.org/wiki/Tess_of_the_D%27Urbervilles_(1891)) · Tess of the D'Urbervilles (1891)
+- [Far from the Madding Crowd](https://en.wikisource.org/wiki/Far_from_the_Madding_Crowd) · Far from the Madding Crowd
+- [Jude the Obscure](https://en.wikisource.org/wiki/Jude_the_Obscure) · Jude the Obscure
+- [Oliver Twist](https://en.wikisource.org/wiki/Oliver_Twist_(1838)) · Oliver Twist (1838)
+- [To the Lighthouse](https://en.wikisource.org/wiki/To_the_Lighthouse) · To the Lighthouse
+- [Orlando](https://en.wikisource.org/wiki/Orlando%3A_A_Biography) · Orlando: A Biography
+- [Lady Chatterley's Lover](https://en.wikisource.org/wiki/Lady_Chatterley%27s_Lover) · Florence: Orioli, 1928 text
+- [Little Women](https://en.wikisource.org/wiki/Little_Women) · Little Women
+- [The Scarlet Letter](https://en.wikisource.org/wiki/Scarlet_Letter_(1850)_2ed) · Scarlet Letter (1850) 2ed
+- [Daisy Miller](https://en.wikisource.org/wiki/Daisy_Miller%3A_A_Study_(New_York%3A_Harper_and_Brothers%2C_1879)) · Daisy Miller: A Study (New York: Harper and Brothers, 1879)
+- [The Portrait of a Lady](https://en.wikisource.org/wiki/The_Portrait_of_a_Lady_(London%3A_Macmillan_%26_Co.%2C_1881)) · The Portrait of a Lady (London: Macmillan & Co., 1881)
+- [The House of Mirth](https://en.wikisource.org/wiki/The_House_of_Mirth) · The House of Mirth
+- [The Age of Innocence](https://en.wikisource.org/wiki/The_Age_of_Innocence) · The Age of Innocence
+- [The Great Gatsby](https://en.wikisource.org/wiki/The_Great_Gatsby_(1925)) · The Great Gatsby (1925)
+- [Mary Barton](https://en.wikisource.org/wiki/Mary_Barton) · Mary Barton
